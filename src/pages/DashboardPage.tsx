@@ -6,7 +6,7 @@ import { Button } from '../components/common/Button';
 
 // import { workoutPlans, nutritionPlans, supplementPlans } from '../../mockData/plans';
 import { workoutPlans, nutritionPlans, supplementPlans } from '../mockData/plans';
-import { Calendar, AlertCircle, CheckCircle, Clock } from 'lucide-react';
+import { Calendar, AlertCircle, Clock } from 'lucide-react';
 import { useMemo } from 'react';
 
 const containerVariants = {

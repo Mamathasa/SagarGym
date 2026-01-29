@@ -2,7 +2,6 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Menu, X, LogOut } from 'lucide-react';
 import { useState } from 'react';
 import { useAuth } from '../../contexts/AuthContext';
-import { Button } from '../common/Button';
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
